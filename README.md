@@ -6,7 +6,7 @@ A betting company sets its odds with predictions of football matches. It current
 
 On the untouched test season 2024/25, the extended data raises the accuracy of our XGBoost model from **55.5% to 57.0%** (+1.5 percentage points, 95% interval +0.5 to +2.4). Almost all of this gain comes from the bookmaker odds; the match statistics add practically nothing. The extended model is level with the betting market, but does not beat it.
 
-With the assignment's profit model, the data is worth **about USD 3,000 to 4,800 per market and year, USD 42,300 for all 11 markets**. The markets do not differ measurably in how much the data helps, so we recommend buying it for all 11 markets at or below these prices.
+With the assignment's profit model, the data is worth **about USD 3,300 to 5,300 per market and year, USD 46,600 for all 11 markets** (95% interval USD 19,700 to 75,000). The markets do not differ measurably in how much the data helps, so every market is priced from the pooled accuracy gain, and we recommend buying the data for all 11 markets at or below these prices.
 
 ## Approach
 
