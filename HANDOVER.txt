@@ -1,12 +1,13 @@
 ML2 SEMESTRAL PROJECT - HANDOVER
-Status on 21 November 2026. Deadline: 30 November 2026.
+Status on 29 November 2026. Deadline: 30 November 2026.
 
-Everything is in modelling/semestral_project.ipynb. Sections 1 to 4 (loading, exploration,
-cleaning, feature engineering) are finished. Sections 5 to 9 (split, models,
-profit, correctness checks, conclusion) are empty headings and are yours.
-The work is split between three people (part 7). Each works in a separate
-notebook on the exported data, and the notebooks are added to the main one at
-the end.
+UPDATE 29 November: the project is complete. All sections 1 to 9 are in
+modelling/semestral_project.ipynb, which runs from top to bottom with data/
+next to it and is the notebook we submit. The three development notebooks
+(baseline.ipynb, models_extended.ipynb, models_final_part.ipynb) were merged
+into it, together with the fixes from their reviews. The rest of this file
+describes the state of 21 November, when sections 5 to 9 were still open, and
+is kept as background.
 
 
 ==============================================================================
